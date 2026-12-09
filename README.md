@@ -96,29 +96,25 @@ Presented the team project *Smart-Buy Mobile Autonomous Robotic Trolley*.
 
 ---
 
-## GitHub Activity
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ANJU-THYAGARAJ&show_icons=true&hide_border=true&bg_color=FFFAF3&title_color=97723B&text_color=35312D&icon_color=B48B4D&border_radius=12" height="170" alt="GitHub Stats" />
+## Let's Connect
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANJU-THYAGARAJ&layout=compact&hide_border=true&bg_color=FFFAF3&title_color=97723B&text_color=35312D&border_radius=12" height="170" alt="Top Languages" />
+<a href="https://anju-thyagaraj.github.io/anju-thyagaraj.github.io./">
+  <img src="https://img.shields.io/badge/Portfolio-9A7335?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/anju-thyagaraj">
+  <img src="https://img.shields.io/badge/LinkedIn-9A7335?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/ANJU-THYAGARAJ">
+  <img src="https://img.shields.io/badge/GitHub-9A7335?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:anjuthyagaraj17@gmail.com">
+  <img src="https://img.shields.io/badge/Email-9A7335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-🌐 **Portfolio:** [Visit My Portfolio](https://anju-thyagaraj.github.io/anju-thyagaraj.github.io./)
-
-💼 **LinkedIn:** [Anju Thyagaraj](https://www.linkedin.com/in/anju-thyagaraj)
-
-💻 **GitHub:** [ANJU-THYAGARAJ](https://github.com/ANJU-THYAGARAJ)
-
-📧 **Email:** [anjuthyagaraj17@gmail.com](mailto:anjuthyagaraj17@gmail.com)
+<br/>
+<br/>
 
 *Building intelligent solutions, one line of code at a time.*
 
