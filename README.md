@@ -10,6 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-9A7335?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anju-thyagaraj)
 [![GitHub](https://img.shields.io/badge/GitHub-9A7335?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANJU-THYAGARAJ)
 [![Email](https://img.shields.io/badge/Email-9A7335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anjuthyagaraj17@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9A7335?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anju-thyagaraj.github.io/anju-thyagaraj.github.io./)
 
 </div>
 
@@ -107,12 +108,17 @@ Presented the team project *Smart-Buy Mobile Autonomous Robotic Trolley*.
 
 ---
 
+<div align="center">
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/anju-thyagaraj) |
-[GitHub](https://github.com/ANJU-THYAGARAJ) |
-[Email](mailto:anjuthyagaraj17@gmail.com)
+🌐 **Portfolio:** [Visit My Portfolio](https://anju-thyagaraj.github.io/anju-thyagaraj.github.io./)
+
+💼 **LinkedIn:** [Anju Thyagaraj](https://www.linkedin.com/in/anju-thyagaraj)
+
+💻 **GitHub:** [ANJU-THYAGARAJ](https://github.com/ANJU-THYAGARAJ)
+
+📧 **Email:** [anjuthyagaraj17@gmail.com](mailto:anjuthyagaraj17@gmail.com)
 
 *Building intelligent solutions, one line of code at a time.*
 
